@@ -30,6 +30,7 @@ netcdf4 = ">=1.7.5,<2"
 s3fs = ">=2026.9.0,<2027"
 rich = ">=15.0.0,<16"
 ipywidgets = ">=8.1.9,<9"
+icechunk = ">=2.4.1,<3"
 
 [feature.region-check.dependencies]
 rich = ">=15.0.0,<16"
@@ -39,7 +40,6 @@ dask = ">=2026.11.0,<2027"
 rusterize = ">=0.9.1, <0.10"
 
 [feature.virtualizarr.dependencies]
-icechunk = "*"
 virtualizarr = "*"
 h5py = "*"
 
