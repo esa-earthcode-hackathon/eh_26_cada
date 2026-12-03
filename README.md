@@ -1,4 +1,4 @@
-# CADA - Cross-domain Anntarctic Data Analysis
+# CADA - Cross-domain Antarctic Data Analysis
 
 Exploiting the EarthCODE Polar datacube to investigate extreme events in Antarctica using multi-domain datasets.
 
