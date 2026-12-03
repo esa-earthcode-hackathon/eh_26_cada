@@ -33,8 +33,8 @@ As case study examples, we investigate a winter speed-up event on George VI Ice 
  2) Explore cross-domain spatio-temporal patterns between relevant variables in specific regions of interest.
 
 ## Datasets
-Antarctic Land Ice data cube
-Antarctic Sea Ice data cube
+Antarctic Land Ice data cube  
+Antarctic Sea Ice data cube  
 Auxiliary data: 
 * Snow wetness
 * CareHEAT ocean temperature [data](https://sextant.ifremer.fr/geonetwork/srv/api/records/87a33c31-5930-4379-8cfa-0b29ceee9756/formatters/xsl-view)
