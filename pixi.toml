@@ -36,5 +36,11 @@ dask = ">=2026.11.0,<2027"
 [feature.region-check.pypi-dependencies]
 rusterize = ">=0.9.1, <0.10"
 
+[feature.virtualizarr.dependencies]
+icechunk = "*"
+virtualizarr = "*"
+h5py = "*"
+
 [environments]
 region-check = ["region-check"]
+virtualizarr = ["virtualizarr"]
